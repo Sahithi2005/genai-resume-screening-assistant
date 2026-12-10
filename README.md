@@ -27,3 +27,6 @@ python -m unittest discover -s tests -v
 ## Limits (be honest in interviews)
 This is a screening *aid*, not a hiring decision-maker. No agreement metric (e.g. "71% matching agreement") is
 claimed here: measuring one needs human-labelled pairs, which this repo does not include.
+
+## Dataset
+Source, size and download steps: [`data/README.md`](data/README.md).
